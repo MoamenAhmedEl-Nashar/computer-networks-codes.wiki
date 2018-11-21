@@ -7,4 +7,4 @@
 ### error output
 ![](https://github.com/MoamenAhmedEl-Nashar/computer-networks-codes/blob/master/error.PNG?raw=true)
 ### console
-![](https://github.com/MoamenAhmedEl-Nashar/computer-networks-codes/blob/master/console.PNG?raw=true)
+![](https://github.com/MoamenAhmedEl-Nashar/computer-networks-codes/blob/master/Console.JPG?raw=true)
